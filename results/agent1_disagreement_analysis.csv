@@ -1,0 +1,12 @@
+Metric,Value
+Total validation pixels,12000.0
+Model disagreement pixels,262.0
+Disagreement rate (%),2.183333333333333
+Total SVM errors,933.0
+Errors in disagreement pixels,116.0
+Errors in agreement pixels,817.0
+Overall SVM error rate (%),7.775
+Disagreement SVM error rate (%),44.274809160305345
+Agreement SVM error rate (%),6.960299880729255
+Error discovery lift,5.69450921675953
+Fraction of SVM errors flagged (%),12.433011789924974
